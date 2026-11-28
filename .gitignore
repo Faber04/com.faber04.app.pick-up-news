@@ -19,6 +19,7 @@ dist-ssr
 .github/*
 !.github/workflows/
 .DS_Store
+AGENTS.md
 *.suo
 *.ntvs*
 *.njsproj
