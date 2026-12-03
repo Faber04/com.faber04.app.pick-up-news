@@ -90,6 +90,7 @@ scripts/               # publish-ftp.sh
 ```bash
 npm run lint       # ESLint, zero warnings
 npm run build      # tsc + vite build
+npm test           # Vitest: RSS parsing, feed text encoding, loading queues (tests/)
 ```
 
 ## Roadmap
